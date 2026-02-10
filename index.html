@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.5;
+            margin: 20px 2rem;
+            margin-bottom: 0 !important;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/sports_dataset.git" target="_blank" class="">Data Set</a>
+    </p>
+    <div class="container">
+
+        <h1>Visualizing Sports Player Data</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+         In this project, you will explore a dataset containing information about sports players and their performance. You will create visualizations to understand how players are distributed across different sports and how practice time relates to performance. By working with bar charts and scatter plots, you will learn how data visualizations help tell simple and clear data stories.
+        </p>
+      
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">
+                Task 1:</b> 👉
+            <a href="https://colab.research.google.com/drive/1iMyd-AMzS7kl-kP8SWVS8QA8AaN3size?usp=sharing" target="_blank">Click To Open Project Template</a>
+            
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 2: Upload CSV File to Google Colab</b>
+            <br><b>Step 1:</b> Download the sports_players.csv file from the link provided by your teacher.
+ <br><b>Step 2:</b> Click the folder icon on the left sidebar of Google Colab.
+ <br><b>Step 3:</b> Click the upload icon (upload to session storage).
+ <br><b>Step 4:</b> Select sports_players.csv from your computer.
+ <br><b>Step 5:</b> Click <b>“Open”</b> and wait for the upload to complete.
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 3: Import Libraries and Load the Dataset</b>
+            <br><b>Step 1:</b> Import the <b>pandas</b> library and give it the nickname <b>pd</b>.
+<br><b>Step 2:</b> Import the <b>pyplot</b> module from the <b>matplotlib</b> library and give it the nickname plt.
+<br><b>Step 3:</b> Read the CSV file <b>sports_players.csv</b> using the <b>read_csv()</b> function and store it in a DataFrame named <b>df</b>.
+<br><b>Step 4:</b> Display the first 5 rows of the DataFrame using the <b>head()</b> method.
+        </p>
+        
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 4: Create a Bar Chart for Number of Players in Each Sport</b>
+            <br><b>Step 1:</b> Count how many players belong to each sport using the <b>value_counts()</b> method on the sport column and store the result in a variable named <b>sport_counts</b>.
+<br><b>Step 2:</b> Create a <b>bar chart</b> using the bar() function of the pyplot module.
+<br><b>Step 3:</b> Use:
+            <ul style="font-size: 1.4rem;text-align: left; margin-top: 0;">
+                <li><b>sport_counts.index</b> as the <b>x-values</b> (sport names), and</li>
+<li><b>sport_counts.values</b> as the <b>y-values</b> (number of players).</li>
+            </ul>
+        </p>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4:</b> Add a title to the chart using the <b>title()</b> function.
+<br><b>Step 5:</b> Add labels to the x-axis and y-axis using the <b>xlabel()</b> and <b>ylabel()</b> functions.
+<br><b>Step 6:</b> Display the bar chart using the <b>show()</b> function of the <b>pyplot</b> module.
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 5: Create a Scatter Plot for Practice Hours vs Average Score</b>
+            <br><b>Step 1:</b> Create a <b>scatter plot</b> using the scatter() function of the pyplot module.
+<br><b>Step 2:</b> Use:
+
+            <ul style="font-size: 1.4rem;text-align: left; margin-top: 0;">
+               <li>the practice_hours column as the <b>x-values</b>, and</li>
+<li>the average_score column as the <b>y-values</b>.</li>
+            </ul>
+        </p>
+        <p style="font-size: 1.5rem;text-align: left;">
+           <b>Step 3:</b> Add a title to the scatter plot using the <b>title()</b> function.
+<br><b>Step 4:</b> Add labels to the x-axis and y-axis using the <b>xlabel()</b> and <b>ylabel()</b> functions.
+<br><b>Step 5:</b> Display the scatter plot using the <b>show()</b> function of the pyplot module.
+        </p>
+       
+
+
+      
+       
+
+        <br><div style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%;font-size: 1.7rem;">
+            <!-- <a href="https://colab.research.google.com/drive/1LaKhG9BGBcy0WEWNLKWynY8kVQEjQ-sE?usp=sharing" target="_blank" class="button">👉 
+                Let's Start</a> -->
+            <!-- <a href="https://github.com/WayToSucceed-Coding/book_dataset.git" target="_blank"
+                class="button"> 👉 Dataset</a> -->
+        </div>
+
+   
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
